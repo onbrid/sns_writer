@@ -1,0 +1,9 @@
+{
+  "url": "",
+  "channels": {
+    "threads": "[아홉째 편] 자산관리 시스템 도입 05단계는 '변동 이력 관리'입니다.\n\n재물조사를 한 번 잘 끝냈어도 평상시 변동 이력이 빠지면 대장은 금세 예전 상태로 돌아갑니다.",
+    "x": "[아홉째 편] 자산관리 시스템 도입 05단계: 실사 후 '변동 이력 관리'가 핵심입니다.",
+    "linkedin": "[아홉째 편] Step 05: Keeping your ledger accurate after the audit through lifecycle change tracking.\n\nA clean physical audit loses value quickly if daily asset movements go unrecorded. To keep the ledger aligned year-round:\n- Log every transfer, rental, repair, and disposal inside the system\n- Reflect changes in installation location and assigned department immediately\n- Use scan history and role-based access to prevent unauthorized removal and maintain audit transparency\n\nSee how OnAMS tracks asset history at https://www.onbrid.com/\n\n#AssetLifecycle #AuditTrail #OnAMS"
+  },
+  "note": "For connect-ai-marketer crossposter: first post of each thread only, text only. The full threads with pictures are in writer-package.json."
+}

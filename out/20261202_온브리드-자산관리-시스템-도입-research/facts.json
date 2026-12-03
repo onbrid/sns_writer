@@ -1,0 +1,262 @@
+{
+  "topic": "온브리드 자산관리 시스템 도입",
+  "checkedAt": "2026-12-02T14:05:33.351Z",
+  "sources": [
+    {
+      "id": "S1",
+      "kind": "web",
+      "url": "https://www.onbrid.com/",
+      "title": "ONBRID | 자산관리 시스템 전문기업",
+      "site": "onbrid.com",
+      "author": "",
+      "published": null,
+      "modified": null,
+      "fetched": "2026-12-02",
+      "chars": 519,
+      "text": "sources/S1.txt",
+      "used": true
+    },
+    {
+      "id": "S2",
+      "kind": "web",
+      "url": "https://www.onbrid.com/",
+      "title": "ONBRID | 자산관리 시스템 전문기업",
+      "site": "onbrid.com",
+      "author": "",
+      "published": null,
+      "modified": null,
+      "fetched": "2026-12-02",
+      "chars": 519,
+      "text": "sources/S2.txt",
+      "used": false
+    },
+    {
+      "id": "S3",
+      "kind": "web",
+      "url": "https://www.onbrid.com/solutions/rfid-asset-management",
+      "title": "RFID 자산관리시스템·RFID 물품관리시스템 | (주)온브리드",
+      "site": "onbrid.com",
+      "author": "",
+      "published": null,
+      "modified": null,
+      "fetched": "2026-12-02",
+      "chars": 2420,
+      "text": "sources/S3.txt",
+      "used": true
+    },
+    {
+      "id": "S4",
+      "kind": "web",
+      "url": "https://www.docugroup.kr/asset.html",
+      "title": "자산관리시스템 | Docu",
+      "site": "docugroup.kr",
+      "author": "",
+      "published": null,
+      "modified": null,
+      "fetched": "2026-12-02",
+      "chars": 1239,
+      "text": "sources/S4.txt",
+      "used": true
+    },
+    {
+      "id": "S5",
+      "kind": "web",
+      "url": "https://www.ussm.co.kr/notice/view?noticeId=38",
+      "title": "유스엠(주) | 고객지원 - [구축사례] 포시즌 호텔 서울, RFID 고정자산관리 시스템 구축 및 재물조사용역 실시 완료_2016",
+      "site": "ussm.co.kr",
+      "author": "",
+      "published": null,
+      "modified": null,
+      "fetched": "2026-12-02",
+      "chars": 1177,
+      "text": "sources/S5.txt",
+      "used": false
+    }
+  ],
+  "facts": [
+    {
+      "text": "온브리드의 지능형 자산관리 솔루션 OnAMS는 자산 등록과 분류부터 취득·이동·폐기 이력, 현장 재물조사, ERP 연계까지 자산의 전체 관리 흐름을 연결한다.",
+      "cites": [
+        "S1"
+      ],
+      "ok": true,
+      "problems": [],
+      "evidence": [
+        {
+          "num": null,
+          "source": "S1",
+          "sentence": "솔루션",
+          "closeness": 100
+        }
+      ]
+    },
+    {
+      "text": "OnAMS는 조직 내부 서버에 구축하는 설치형 서비스와 웹 기반 클라우드 서비스 중 선택해 도입할 수 있다.",
+      "cites": [
+        "S1"
+      ],
+      "ok": true,
+      "problems": [],
+      "evidence": [
+        {
+          "num": null,
+          "source": "S1",
+          "sentence": "OnAMS 소개",
+          "closeness": 57
+        }
+      ]
+    },
+    {
+      "text": "온브리드 현장 서비스(재물조사·데이터 정비)는 자산 대장과 현장 실물을 대조하고 조사 대상·위치·확인 내역을 기록해 불일치하거나 추가 확인이 필요한 정보를 결과 보고와 후속 관리 기준으로 제공한다.",
+      "cites": [
+        "S1"
+      ],
+      "ok": true,
+      "problems": [],
+      "evidence": [
+        {
+          "num": null,
+          "source": "S1",
+          "sentence": "현장 서비스",
+          "closeness": 100
+        }
+      ]
+    },
+    {
+      "text": "온브리드 RFID 자산관리시스템은 RFID 태그·리더기 기반 식별과 바코드·QR 라벨 기반 개별 확인을 자산의 운영 환경에 맞게 구분해 관리 흐름에 연결한다.",
+      "cites": [
+        "S3"
+      ],
+      "ok": true,
+      "problems": [],
+      "evidence": [
+        {
+          "num": null,
+          "source": "S3",
+          "sentence": "RFID 자산관리",
+          "closeness": 100
+        }
+      ]
+    },
+    {
+      "text": "온브리드가 제시하는 자산관리 도입과 운영 흐름은 01 관리 대상 확인(자산 분류·대장 항목·업무 범위 정리), 02 식별 체계 구성(RFID 태그·리더기 또는 바코드·QR 라벨 적용 방식 결정), 03 자산 정보 등록(식별 정보·위치·담당 부서·이력 항목 연결), 04 현장 확인 운영(재물조사와 수시 확인 과정에서 자산 대장과 현장 내역 대조), 05 변동 이력 관리(이동·대여·수선·폐기 이력 관리), 06 결과 확인(조사 진행 내역과 자산 현황 확인)으로 이어진다.",
+      "cites": [
+        "S3"
+      ],
+      "ok": true,
+      "problems": [],
+      "evidence": [
+        {
+          "num": "01",
+          "source": "S3",
+          "sentence": "01관리 대상 확인자산 분류, 대장 항목, 확인이 필요한 업무 범위를 정리합니다."
+        },
+        {
+          "num": "02",
+          "source": "S3",
+          "sentence": "02식별 체계 구성RFID 태그·리더기 또는 바코드·QR 라벨의 적용 방식을 정합니다."
+        },
+        {
+          "num": "03",
+          "source": "S3",
+          "sentence": "03자산 정보 등록자산 식별 정보와 위치, 담당 부서, 이력 항목을 연결합니다."
+        },
+        {
+          "num": "04",
+          "source": "S3",
+          "sentence": "04현장 확인 운영재물조사와 수시 확인 과정에서 자산 대장과 현장 내역을 대조합니다."
+        },
+        {
+          "num": "05",
+          "source": "S3",
+          "sentence": "05변동 이력 관리이동, 대여, 수선, 폐기 등 자산 변동 정보를 관리합니다."
+        },
+        {
+          "num": "06",
+          "source": "S3",
+          "sentence": "06결과 확인조사 진행 내역과 자산 현황을 화면에서 확인합니다."
+        }
+      ]
+    },
+    {
+      "text": "RFID 도입 시 확인할 구성과 조건에는 자산 재질과 현장 조건(서버·철제 비품 등 금속 자산의 금속용 On-Metal 태그 적용 여부, 액체·밀집 배치·주변 자산 영향 검토), 리더기와 조사 동선(핸드헬드 RFID 리더기 휴대 방식·조사 동선·통신 환경 검토), RFID·바코드·QR 병행 적용 범위, 기존 자산대장 연결(기존 자산번호와 RFID 식별정보 매핑·기준 시스템·데이터 갱신 주기·ERP 연계 인터페이스 및 오류 처리 절차)이 포함된다.",
+      "cites": [
+        "S3"
+      ],
+      "ok": true,
+      "problems": [],
+      "evidence": [
+        {
+          "num": null,
+          "source": "S3",
+          "sentence": "RFID",
+          "closeness": 100
+        }
+      ]
+    },
+    {
+      "text": "태그·리더기, 데이터 정비, 시스템 연계, 현장 작업은 도입비용을 구성하는 항목이며 자산 수와 사업장, 조사 범위에 맞춰 구성을 검토한다.",
+      "cites": [
+        "S3"
+      ],
+      "ok": true,
+      "problems": [],
+      "evidence": [
+        {
+          "num": null,
+          "source": "S3",
+          "sentence": "태그·리더기, 데이터 정비, 시스템 연계, 현장 작업은 도입비용을 구성하는 항목입니다.",
+          "closeness": 88
+        }
+      ]
+    },
+    {
+      "text": "온브리드 자산관리 화면은 자산 관리 대장(ASSET LIST), 현장 확인 내역(SURVEY), 모바일 확인 화면(MOBILE), 조사 진행 현황(PROGRESS)으로 구성된다.",
+      "cites": [
+        "S3"
+      ],
+      "ok": true,
+      "problems": [],
+      "evidence": [
+        {
+          "num": null,
+          "source": "S3",
+          "sentence": "ASSET LIST자산 관리 대장자산별 식별 정보, 위치, 이력을 관리하는 화면입니다.",
+          "closeness": 44
+        }
+      ]
+    },
+    {
+      "text": "QR 전자 자산관리시스템의 장점은 앱 설치가 불필요한 반응형 웹 환경에서 스마트폰으로 QR코드를 스캔해 스캔 즉시 시스템 장부와 위치·담당자·상태 정보를 자동 업데이트할 수 있다는 점이다.",
+      "cites": [
+        "S4"
+      ],
+      "ok": true,
+      "problems": [],
+      "evidence": [
+        {
+          "num": null,
+          "source": "S4",
+          "sentence": "QR전자 자산관리시스템",
+          "closeness": 100
+        }
+      ]
+    },
+    {
+      "text": "QR 기반 자산관리는 분산된 창고나 방대한 자산을 수동 실사할 때 드는 비용을 줄이고, 부서별 분출 관리와 스캔 이력 기록을 통해 부정 유출을 차단하고 적정 재고 유지에 도움을 준다.",
+      "cites": [
+        "S4"
+      ],
+      "ok": true,
+      "problems": [],
+      "evidence": [
+        {
+          "num": null,
+          "source": "S4",
+          "sentence": "방대한 자산",
+          "closeness": 100
+        }
+      ]
+    }
+  ]
+}

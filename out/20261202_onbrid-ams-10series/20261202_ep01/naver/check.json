@@ -1,0 +1,18 @@
+{
+  "ok": true,
+  "fails": 0,
+  "warns": 1,
+  "findings": [
+    {
+      "platform": "naver",
+      "rule": "seo",
+      "level": "warn",
+      "part": null,
+      "message": "Naver blog: no heading has \"자산관리 시스템 도입\".",
+      "fix": "Use the words in one heading."
+    }
+  ],
+  "images": [],
+  "checkedAt": "2026-12-02T14:14:56.639Z",
+  "hash": "cb5797d57434e88a55d54f340a00583b9555007d52cfe9f2a69f4888d453848a"
+}

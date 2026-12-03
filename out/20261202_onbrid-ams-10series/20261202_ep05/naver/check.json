@@ -1,0 +1,34 @@
+{
+  "ok": true,
+  "fails": 0,
+  "warns": 3,
+  "findings": [
+    {
+      "platform": "naver",
+      "rule": "watchPhrases",
+      "level": "warn",
+      "part": 0,
+      "message": "Naver blog the article: \"또한\" often sounds written, not spoken.",
+      "fix": "Keep it only if you really talk like that."
+    },
+    {
+      "platform": "naver",
+      "rule": "seo",
+      "level": "warn",
+      "part": null,
+      "message": "Naver blog: the title is 45 characters; up to about 40 shows in search.",
+      "fix": "Cut the title, search words first."
+    },
+    {
+      "platform": "naver",
+      "rule": "seo",
+      "level": "warn",
+      "part": null,
+      "message": "Naver blog: no heading has \"RFID 도입 조건\".",
+      "fix": "Use the words in one heading."
+    }
+  ],
+  "images": [],
+  "checkedAt": "2026-12-02T14:17:23.041Z",
+  "hash": "286738db4fbaa90636914947d0e189fa5822ac4f82ae1ba91f30af4bf7b1ba9d"
+}

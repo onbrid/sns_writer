@@ -1,0 +1,128 @@
+{
+  "made": "2026-12-02T14:20:07.054Z",
+  "status": "needs human OK",
+  "source": "온브리드 자산관리 시스템 도입",
+  "paths": "relative to the run folder (the folder that holds handoff/)",
+  "platforms": [
+    {
+      "platform": "threads",
+      "ready": true,
+      "title": "",
+      "tags": [
+        "자산관리"
+      ],
+      "videos": [],
+      "parts": [
+        {
+          "text": "[아홉째 편] 자산관리 시스템 도입 05단계는 '변동 이력 관리'입니다.\n\n재물조사를 한 번 잘 끝냈어도 평상시 변동 이력이 빠지면 대장은 금세 예전 상태로 돌아갑니다.",
+          "images": [
+            "threads/images/01_title.png"
+          ]
+        },
+        {
+          "text": "자산의 설치 위치와 사용 부서가 바뀔 때마다 이동, 대여, 수선, 폐기 이력을 시스템에 연결해야 합니다.\n스캔 이력 기록과 부서별 분출 관리가 쌓이면 부정 유출을 막고 적정 재고를 유지하는 데도 도움이 됩니다.",
+          "images": []
+        },
+        {
+          "text": "온브리드 자산관리는 식별 결과를 자산 위치, 담당 부서, 변동 이력과 함께 확인할 수 있도록 구성돼 있습니다.\n\n자세한 이력 관리 기능은 https://www.onbrid.com/ 에서 확인할 수 있습니다.\n마지막 마지막 편에서는 대시보드 기반 결과 확인과 도입 비용 검토 기준을 정리합니다.\n\n#자산관리",
+          "images": [
+            "threads/images/02_steps.png"
+          ]
+        }
+      ]
+    },
+    {
+      "platform": "naver",
+      "ready": true,
+      "title": "[아홉째 편] 자산 변동 이력 관리, 실사 이후에도 대장이 어긋나지 않는 비결",
+      "tags": [
+        "자산관리",
+        "변동이력관리",
+        "자산이동",
+        "자산폐기",
+        "온브리드",
+        "OnAMS",
+        "재고관리"
+      ],
+      "videos": [],
+      "parts": [
+        {
+          "text": "정기 재물조사를 무사히 마쳤더라도 평상시 자산의 움직임을 놓치면 다음 실사 때 또다시 불일치가 쌓입니다. 온브리드(https://www.onbrid.com/) 도입 흐름의 05단계인 '변동 이력 관리'는 이동, 대여, 수선, 폐기 같은 일상 변동을 시스템에 남기는 과정입니다 [3].\n\n1. 이동·대여·수선·폐기 이력을 한 흐름으로\n\n자산은 한 자리에만 머물지 않습니다. 다른 부서로 이동하거나 직원에게 대여되고, 고장이 나면 수선을 거쳐 결국 폐기됩니다. 온브리드 OnAMS는 취득부터 이동, 대여, 수선, 폐기까지 자산의 전체 관리 흐름을 연결해 식별 결과와 함께 자산 위치, 담당 부서, 변동 이력을 조회할 수 있도록 지원합니다 [1][3].\n\n2. 부서별 분출 관리와 투명한 감사 체계\n\n변동 이력이 스캔 데이터로 남으면 관리의 투명성이 높아집니다. 권한 제어와 이력 추적을 통해 자산 유출을 막고, 부서별 분출 관리와 스캔 이력 기록으로 불투명한 반출입이나 재고 불일치를 줄여 적정 재고를 유지하는 데 도움이 됩니다 [4].\n\n3. 상시 운영을 위한 마지막 단계\n\n변동 이력이 일상 업무에 자리 잡으면 자산관리는 연례행사가 아니라 상시 운영 체계로 바뀝니다. 온브리드의 변동 이력 관리 화면은 https://www.onbrid.com/ 에서 확인하실 수 있으며, 마지막 마지막 편에서는 결과 확인(PROGRESS) 대시보드와 도입 비용 구성 항목을 정리하겠습니다.\n\n출처\n\n- ONBRID | 자산관리 시스템 전문기업, onbrid.com, https://www.onbrid.com/\n- RFID 자산관리시스템·RFID 물품관리시스템 | (주)온브리드, onbrid.com, https://www.onbrid.com/\n- 자산관리시스템 | Docu, docugroup.kr, https://www.docugroup.kr/asset.html",
+          "images": [
+            "naver/images/01_title.png",
+            "naver/images/02_steps.png",
+            "naver/images/03_quote_0000.png"
+          ]
+        }
+      ]
+    },
+    {
+      "platform": "x",
+      "ready": true,
+      "title": "",
+      "tags": [
+        "자산관리",
+        "이력관리"
+      ],
+      "videos": [],
+      "parts": [
+        {
+          "text": "[아홉째 편] 자산관리 시스템 도입 05단계: 실사 후 '변동 이력 관리'가 핵심입니다.",
+          "images": [
+            "x/images/01_title.png"
+          ]
+        },
+        {
+          "text": "이동, 대여, 수선, 폐기 이력을 설치 위치·사용 부서 정보와 함께 꾸준히 남겨야 대장이 어긋나지 않습니다.",
+          "images": []
+        },
+        {
+          "text": "스캔 이력 추적은 투명한 감사와 적정 재고 유지에도 도움이 됩니다.\n참고: https://www.onbrid.com/\n\n#자산관리 #이력관리",
+          "images": []
+        }
+      ]
+    },
+    {
+      "platform": "linkedin",
+      "ready": true,
+      "title": "",
+      "tags": [
+        "AssetLifecycle",
+        "AuditTrail",
+        "OnAMS"
+      ],
+      "videos": [],
+      "parts": [
+        {
+          "text": "[아홉째 편] Step 05: Keeping your ledger accurate after the audit through lifecycle change tracking.\n\nA clean physical audit loses value quickly if daily asset movements go unrecorded. To keep the ledger aligned year-round:\n- Log every transfer, rental, repair, and disposal inside the system\n- Reflect changes in installation location and assigned department immediately\n- Use scan history and role-based access to prevent unauthorized removal and maintain audit transparency\n\nSee how OnAMS tracks asset history at https://www.onbrid.com/\n\n#AssetLifecycle #AuditTrail #OnAMS",
+          "images": [
+            "linkedin/images/01_title.png"
+          ]
+        }
+      ]
+    },
+    {
+      "platform": "instagram",
+      "ready": true,
+      "title": "",
+      "tags": [
+        "자산관리",
+        "변동이력",
+        "온브리드",
+        "OnAMS",
+        "감사대응"
+      ],
+      "videos": [],
+      "parts": [
+        {
+          "text": "[아홉째 편] 재물조사 뒤에도 대장이 어긋나지 않으려면?\n\n이동, 대여, 수선, 폐기 같은 변동 이력을 설치 위치와 사용 부서 정보에 바로 반영해야 합니다.\n권한 제어와 스캔 이력 기록이 쌓이면 자산 유출을 막고 투명한 관리 체계를 유지할 수 있습니다.\n\n마지막 마지막 편에서는 '결과 확인 대시보드와 도입 비용 검토'를 정리합니다.\n참고: https://www.onbrid.com/\n\n#자산관리 #변동이력 #온브리드 #OnAMS #감사대응",
+          "images": [
+            "instagram/images/01_title.png",
+            "instagram/images/02_steps.png",
+            "instagram/images/03_title.png"
+          ]
+        }
+      ]
+    }
+  ]
+}

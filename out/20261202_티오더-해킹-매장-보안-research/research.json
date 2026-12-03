@@ -1,0 +1,47 @@
+{
+  "kind": "research",
+  "topic": "티오더 해킹 매장 보안",
+  "lang": "ko",
+  "created": "2026-12-02T13:12:08.387Z",
+  "sources": [
+    {
+      "id": "S1",
+      "kind": "web",
+      "url": "https://www.mk.co.kr/news/business/12224361",
+      "title": "테이블 주문 1위 티오더 해킹…점주 비번·손님 번호 샜다",
+      "site": "매일경제",
+      "author": "공준호",
+      "published": "2026-12-02",
+      "modified": "2026-12-02",
+      "fetched": "2026-12-02",
+      "chars": 8802,
+      "text": "sources/S1.txt"
+    },
+    {
+      "id": "S2",
+      "kind": "web",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147722",
+      "title": "테이블오더 1위 티오더 해킹... 점주 계정·고객 번호 유출",
+      "site": "보안뉴스",
+      "author": "조재호 기자",
+      "published": "2026-12-02",
+      "modified": "2026-12-02",
+      "fetched": "2026-12-02",
+      "chars": 1079,
+      "text": "sources/S2.txt"
+    },
+    {
+      "id": "S3",
+      "kind": "web",
+      "url": "https://www.newspim.com/news/view/20261202001337",
+      "title": "'테이블 주문 1위' 티오더 해킹…손님 번호에 식당·방문 시간까지 샜다",
+      "site": "뉴스핌",
+      "author": "",
+      "published": "2026-12-02",
+      "modified": "2026-12-02",
+      "fetched": "2026-12-02",
+      "chars": 1645,
+      "text": "sources/S3.txt"
+    }
+  ]
+}

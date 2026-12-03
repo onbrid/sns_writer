@@ -1,0 +1,9 @@
+{
+  "url": "",
+  "channels": {
+    "threads": "[열째 편] 자산관리 시스템 도입 마지막 06단계는 '결과 확인'과 도입 비용 검토입니다.\n\n부서와 위치별 조사 진행 현황(PROGRESS)을 대시보드와 목록 화면에서 바로 확인합니다.",
+    "x": "[열째 편] 자산관리 시스템 도입 마지막 단계: 결과 확인(PROGRESS)과 비용 구성 검토.",
+    "linkedin": "[열째 편] Step 06: Monitoring audit progress and budgeting the four components of asset management adoption.\n\nIn the final stage, teams review audit completion and asset status across departments and locations using the PROGRESS dashboard alongside ASSET LIST, SURVEY, and MOBILE views.\n\nWhen planning your adoption budget, account for four core components:\n- Tags and readers (RFID and/or Barcode/QR)\n- Legacy ledger data cleansing\n- System and ERP integration\n- On-site tagging and physical audit execution\n\nTailoring these four elements to your asset count, site locations, and audit scope avoids over-investing.\n\nThank you for following the ten-part series. Explore OnAMS and request a consultation at https://www.onbrid.com/\n\n#AssetManagement #ITBudgeting #OnAMS"
+  },
+  "note": "For connect-ai-marketer crossposter: first post of each thread only, text only. The full threads with pictures are in writer-package.json."
+}

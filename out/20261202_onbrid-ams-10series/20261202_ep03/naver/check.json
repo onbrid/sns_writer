@@ -1,0 +1,34 @@
+{
+  "ok": true,
+  "fails": 0,
+  "warns": 3,
+  "findings": [
+    {
+      "platform": "naver",
+      "rule": "seo",
+      "level": "warn",
+      "part": null,
+      "message": "Naver blog: the title does not have the search words \"자산관리 설치형 클라우드\".",
+      "fix": "Put them near the front of the title."
+    },
+    {
+      "platform": "naver",
+      "rule": "seo",
+      "level": "warn",
+      "part": null,
+      "message": "Naver blog: the first paragraph does not have \"자산관리 설치형 클라우드\".",
+      "fix": "Say the search words once in the first paragraph."
+    },
+    {
+      "platform": "naver",
+      "rule": "seo",
+      "level": "warn",
+      "part": null,
+      "message": "Naver blog: no heading has \"자산관리 설치형 클라우드\".",
+      "fix": "Use the words in one heading."
+    }
+  ],
+  "images": [],
+  "checkedAt": "2026-12-02T14:16:12.366Z",
+  "hash": "7be581510024ec0d77478b8af48f3f62950368a18eee3a4a2d737c69f68ecb7e"
+}

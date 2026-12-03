@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "fails": 0,
+  "warns": 2,
+  "findings": [
+    {
+      "platform": "naver",
+      "rule": "seo",
+      "level": "warn",
+      "part": null,
+      "message": "Naver blog: the title is 44 characters; up to about 40 shows in search.",
+      "fix": "Cut the title, search words first."
+    },
+    {
+      "platform": "naver",
+      "rule": "seo",
+      "level": "warn",
+      "part": null,
+      "message": "Naver blog: no heading has \"자산 정보 등록\".",
+      "fix": "Use the words in one heading."
+    }
+  ],
+  "images": [],
+  "checkedAt": "2026-12-02T14:18:37.976Z",
+  "hash": "ceb64cf1d192f68d48e224198d5ad3a5137017be491c358ba3683a0cc760eafe"
+}

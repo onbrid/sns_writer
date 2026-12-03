@@ -1,0 +1,128 @@
+{
+  "made": "2026-12-02T14:15:53.693Z",
+  "status": "needs human OK",
+  "source": "온브리드 자산관리 시스템 도입",
+  "paths": "relative to the run folder (the folder that holds handoff/)",
+  "platforms": [
+    {
+      "platform": "threads",
+      "ready": true,
+      "title": "",
+      "tags": [
+        "자산관리"
+      ],
+      "videos": [],
+      "parts": [
+        {
+          "text": "[둘째 편] 자산관리 시스템 도입 01단계는 솔루션을 고르는 게 아니라 '관리 대상 확인'입니다.\n\n무엇을 어디까지 관리할지 정하지 않으면 태그를 붙여도 대장이 다시 어지러워집니다.",
+          "images": [
+            "threads/images/01_title.png"
+          ]
+        },
+        {
+          "text": "온브리드가 제시하는 첫 단계에서는 세 부분을 먼저 정리합니다.\n첫째, 자산 분류 체계입니다.\n둘째, 대장에 담을 기본 항목입니다.\n셋째, 확인이 필요한 업무 범위입니다.",
+          "images": []
+        },
+        {
+          "text": "비품, 장비, 물품 중 어떤 자산을 추적할지 정하고, 위치와 담당 부서, 이력 항목 기준을 세워야 다음 단계인 식별 체계 구성이 매끄럽게 이어집니다.\n\n도입 흐름 전체 구조는 https://www.onbrid.com/ 에서 볼 수 있습니다.\n다음 회차에서는 설치형과 클라우드 서비스 선택 기준을 다룹니다.\n\n#자산관리",
+          "images": [
+            "threads/images/02_steps.png"
+          ]
+        }
+      ]
+    },
+    {
+      "platform": "naver",
+      "ready": true,
+      "title": "[둘째 편] 자산관리 시스템 도입 01단계, 관리 대상과 업무 범위부터 정하세요",
+      "tags": [
+        "자산관리",
+        "자산관리대장",
+        "재물조사",
+        "자산분류",
+        "온브리드",
+        "OnAMS",
+        "총무실무"
+      ],
+      "videos": [],
+      "parts": [
+        {
+          "text": "자산관리 시스템 도입을 결심한 뒤 곧바로 태그나 리더기부터 알아보는 경우가 많습니다. 하지만 온브리드(https://www.onbrid.com/)가 제시하는 도입과 운영 흐름의 01단계는 '관리 대상 확인'입니다 [3]. 무엇을 어디까지 관리할지 기준이 서야 이후 데이터 정비와 식별 체계 설계가 흔들리지 않습니다.\n\n1. 자산 분류와 대장 항목 정리하기\n\n조직마다 관리해야 하는 자산의 성격이 다릅니다. 비품, IT 장비, 물품 등 모든 비즈니스 자산은 품목 특성에 따라 속성 설정을 달리해야 합니다 [4]. 먼저 관리할 자산 분류를 나누고, 대장에 기본로 남길 항목(식별 정보, 설치 위치, 사용 부서, 변동 이력 등)을 정의해야 합니다 [3].\n\n2. 확인이 필요한 업무 범위 정하기\n\n정기 재물조사만 자동화할 것인지, 평상시 이동·대여·수선·폐기 같은 변동 이력까지 실시간으로 추적할 것인지 범위를 정해야 합니다 [3]. 부서별 분출 관리나 반출입 투명성이 중요한 현장이라면 스캔 이력 기록 범위까지 초반에 합의해 두는 편이 좋습니다 [4].\n\n3. 다음 단계로 넘어가기 전 체크포인트\n\n관리 대상과 업무 범위가 정리되었다면, 이제 우리 조직의 보안 정책과 IT 인프라에 맞는 구축 방식을 고를 차례입니다. 온브리드의 자산관리 도입 단계 안내는 https://www.onbrid.com/ 에서 자세히 확인할 수 있으며, 다음 셋째 편에서는 설치형 서비스와 클라우드 서비스의 선택 기준을 비교해 보겠습니다.\n\n출처\n\n- ONBRID | 자산관리 시스템 전문기업, onbrid.com, https://www.onbrid.com/\n- RFID 자산관리시스템·RFID 물품관리시스템 | (주)온브리드, onbrid.com, https://www.onbrid.com/\n- 자산관리시스템 | Docu, docugroup.kr, https://www.docugroup.kr/asset.html",
+          "images": [
+            "naver/images/01_title.png",
+            "naver/images/02_steps.png",
+            "naver/images/03_quote_0000.png"
+          ]
+        }
+      ]
+    },
+    {
+      "platform": "x",
+      "ready": true,
+      "title": "",
+      "tags": [
+        "자산관리",
+        "OnAMS"
+      ],
+      "videos": [],
+      "parts": [
+        {
+          "text": "[둘째 편] 자산관리 시스템 도입 첫 단계는 장비 구매가 아니라 '관리 대상 확인'입니다.",
+          "images": [
+            "x/images/01_title.png"
+          ]
+        },
+        {
+          "text": "자산 분류, 대장 기본 항목, 재물조사와 변동 이력 중 어디까지 추적할지 업무 범위를 먼저 정해야 합니다.",
+          "images": []
+        },
+        {
+          "text": "기준이 잡혀야 식별 방식과 관리 절차가 깔끔하게 연결됩니다.\n도입 흐름 보기: https://www.onbrid.com/\n\n#자산관리 #OnAMS",
+          "images": []
+        }
+      ]
+    },
+    {
+      "platform": "linkedin",
+      "ready": true,
+      "title": "",
+      "tags": [
+        "AssetManagement",
+        "Operations",
+        "OnAMS"
+      ],
+      "videos": [],
+      "parts": [
+        {
+          "text": "[둘째 편] Step 01 of adopting an asset management system is not buying hardware. It is defining what you manage and the scope of verification.\n\nBefore choosing tags or readers, clarify three fundamentals:\n- Asset classification across equipment, fixtures, and supplies\n- Required ledger fields such as location, department, and lifecycle history\n- Operational scope covering periodic audits as well as transfers, rentals, repairs, and disposals\n\nAligning your existing ledger with actual field verification needs prevents rework later when you configure identification methods.\n\nSee the full adoption framework at https://www.onbrid.com/\n\n#AssetManagement #Operations #OnAMS",
+          "images": [
+            "linkedin/images/01_title.png"
+          ]
+        }
+      ]
+    },
+    {
+      "platform": "instagram",
+      "ready": true,
+      "title": "",
+      "tags": [
+        "자산관리",
+        "자산관리시스템",
+        "온브리드",
+        "OnAMS",
+        "총무업무"
+      ],
+      "videos": [],
+      "parts": [
+        {
+          "text": "[둘째 편] 자산관리 시스템 도입, 첫 단추는 '관리 대상 확인'입니다.\n\n어떤 자산을 관리할지 분류하고, 대장에 남길 항목과 현장 확인 업무 범위를 먼저 정리해야 합니다.\n기준이 서야 태그 선택과 시스템 구축이 흔들리지 않습니다.\n\n다음 회차에서는 '설치형 vs 클라우드 서비스' 선택 기준을 알아봅니다.\n참고: https://www.onbrid.com/\n\n#자산관리 #자산관리시스템 #온브리드 #OnAMS #총무업무",
+          "images": [
+            "instagram/images/01_title.png",
+            "instagram/images/02_steps.png",
+            "instagram/images/03_title.png"
+          ]
+        }
+      ]
+    }
+  ]
+}

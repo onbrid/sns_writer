@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "fails": 0,
+  "warns": 2,
+  "findings": [
+    {
+      "platform": "naver",
+      "rule": "seo",
+      "level": "warn",
+      "part": null,
+      "message": "Naver blog: the first paragraph does not have \"현장 재물조사\".",
+      "fix": "Say the search words once in the first paragraph."
+    },
+    {
+      "platform": "naver",
+      "rule": "seo",
+      "level": "warn",
+      "part": null,
+      "message": "Naver blog: no heading has \"현장 재물조사\".",
+      "fix": "Use the words in one heading."
+    }
+  ],
+  "images": [],
+  "checkedAt": "2026-12-02T14:19:13.713Z",
+  "hash": "e6ffbadd0b07fb754e0df021448790fc27f65e3a001ac191017a1bccdbcd499c"
+}

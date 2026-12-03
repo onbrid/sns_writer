@@ -1,0 +1,21 @@
+{
+  "platform": "instagram",
+  "title": "",
+  "tags": [
+    "자산관리",
+    "RFID",
+    "온브리드",
+    "재물조사",
+    "스마트관리"
+  ],
+  "parts": [
+    {
+      "text": "[다섯째 편] RFID 태그만 붙이면 끝날까요? 현장 조건 점검이 먼저입니다.\n\n서버나 철제 비품은 금속용(On-Metal) 태그 적용 여부를 봐야 하고, 액체나 밀집 배치 환경에서는 실제 판독 범위를 확인해야 합니다.\n핸드헬드 리더기 동선과 통신 환경, 바코드·QR 병행 범위도 함께 정리하세요.\n\n다음 회차에서는 '기존 자산대장 정비와 ERP 연계'를 다룹니다.\n참고: https://www.onbrid.com/\n\n#자산관리 #RFID #온브리드 #재물조사 #스마트관리",
+      "images": [
+        "images/01_title.png",
+        "images/02_steps.png",
+        "images/03_title.png"
+      ]
+    }
+  ]
+}

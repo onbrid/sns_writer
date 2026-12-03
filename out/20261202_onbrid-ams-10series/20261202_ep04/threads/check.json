@@ -1,0 +1,18 @@
+{
+  "ok": true,
+  "fails": 0,
+  "warns": 1,
+  "findings": [
+    {
+      "platform": "threads",
+      "rule": "hooks",
+      "level": "warn",
+      "part": 0,
+      "message": "Threads: the first line is 66 characters; about 60 show before \"more\", so the point should be in them.",
+      "fix": "Put the most surprising true thing in the first line."
+    }
+  ],
+  "images": [],
+  "checkedAt": "2026-12-02T14:16:38.090Z",
+  "hash": "926d76df7500a3cd25510db8d413dc44ba55c3e96a8d40ac53105c0a51386c79"
+}

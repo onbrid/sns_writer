@@ -1,0 +1,73 @@
+{
+  "kind": "research",
+  "topic": "온브리드 자산관리 시스템 도입",
+  "lang": "ko",
+  "created": "2026-12-02T14:04:11.519Z",
+  "sources": [
+    {
+      "id": "S1",
+      "kind": "web",
+      "url": "https://www.onbrid.com/",
+      "title": "ONBRID | 자산관리 시스템 전문기업",
+      "site": "onbrid.com",
+      "author": "",
+      "published": null,
+      "modified": null,
+      "fetched": "2026-12-02",
+      "chars": 519,
+      "text": "sources/S1.txt"
+    },
+    {
+      "id": "S2",
+      "kind": "web",
+      "url": "https://www.onbrid.com/",
+      "title": "ONBRID | 자산관리 시스템 전문기업",
+      "site": "onbrid.com",
+      "author": "",
+      "published": null,
+      "modified": null,
+      "fetched": "2026-12-02",
+      "chars": 519,
+      "text": "sources/S2.txt"
+    },
+    {
+      "id": "S3",
+      "kind": "web",
+      "url": "https://www.onbrid.com/solutions/rfid-asset-management",
+      "title": "RFID 자산관리시스템·RFID 물품관리시스템 | (주)온브리드",
+      "site": "onbrid.com",
+      "author": "",
+      "published": null,
+      "modified": null,
+      "fetched": "2026-12-02",
+      "chars": 2420,
+      "text": "sources/S3.txt"
+    },
+    {
+      "id": "S4",
+      "kind": "web",
+      "url": "https://www.docugroup.kr/asset.html",
+      "title": "자산관리시스템 | Docu",
+      "site": "docugroup.kr",
+      "author": "",
+      "published": null,
+      "modified": null,
+      "fetched": "2026-12-02",
+      "chars": 1239,
+      "text": "sources/S4.txt"
+    },
+    {
+      "id": "S5",
+      "kind": "web",
+      "url": "https://www.ussm.co.kr/notice/view?noticeId=38",
+      "title": "유스엠(주) | 고객지원 - [구축사례] 포시즌 호텔 서울, RFID 고정자산관리 시스템 구축 및 재물조사용역 실시 완료_2016",
+      "site": "ussm.co.kr",
+      "author": "",
+      "published": null,
+      "modified": null,
+      "fetched": "2026-12-02",
+      "chars": 1177,
+      "text": "sources/S5.txt"
+    }
+  ]
+}

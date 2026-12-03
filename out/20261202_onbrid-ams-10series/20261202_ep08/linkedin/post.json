@@ -1,0 +1,17 @@
+{
+  "platform": "linkedin",
+  "title": "",
+  "tags": [
+    "PhysicalAudit",
+    "AssetManagement",
+    "OnAMS"
+  ],
+  "parts": [
+    {
+      "text": "[여덟째 편] Step 04: Running physical inventory audits with mobile devices and handheld readers.\n\nPaper checklists create double work. With smart terminals and mobile web views, field audits update the central ledger as your team walks the floor:\n- Scan RFID tags or QR labels directly from the MOBILE interface\n- Match physical items against ledger records in real time\n- Track verified items and discrepancies inside the SURVEY screen for follow-up reporting\n\nSee how field verification works at https://www.onbrid.com/\n\n#PhysicalAudit #AssetManagement #OnAMS",
+      "images": [
+        "images/01_title.png"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "ok": true,
+  "fails": 0,
+  "warns": 4,
+  "findings": [
+    {
+      "platform": "naver",
+      "rule": "seo",
+      "level": "warn",
+      "part": null,
+      "message": "Naver blog: the title is 44 characters; up to about 40 shows in search.",
+      "fix": "Cut the title, search words first."
+    },
+    {
+      "platform": "naver",
+      "rule": "seo",
+      "level": "warn",
+      "part": null,
+      "message": "Naver blog: the title does not have the search words \"자산관리 관리 대상\".",
+      "fix": "Put them near the front of the title."
+    },
+    {
+      "platform": "naver",
+      "rule": "seo",
+      "level": "warn",
+      "part": null,
+      "message": "Naver blog: the first paragraph does not have \"자산관리 관리 대상\".",
+      "fix": "Say the search words once in the first paragraph."
+    },
+    {
+      "platform": "naver",
+      "rule": "seo",
+      "level": "warn",
+      "part": null,
+      "message": "Naver blog: no heading has \"자산관리 관리 대상\".",
+      "fix": "Use the words in one heading."
+    }
+  ],
+  "images": [],
+  "checkedAt": "2026-12-02T14:15:33.472Z",
+  "hash": "19bb60d62783292561016d15c350f56e9be8418ebe296ffebdc77879181eb0ec"
+}

@@ -1,0 +1,17 @@
+{
+  "platform": "linkedin",
+  "title": "",
+  "tags": [
+    "AssetManagement",
+    "CloudComputing",
+    "EnterpriseSoftware"
+  ],
+  "parts": [
+    {
+      "text": "[셋째 편] On-premise or cloud? Choosing the right deployment model for your asset management system.\n\nOnce your asset scope is clear, the next decision is infrastructure:\n- On-premise installation runs on your organization's internal servers, fitting strict network isolation or internal security policies.\n- Cloud service provides web-based access without managing dedicated server hardware, enabling fast rollout across distributed teams.\n\nOnbrid's OnAMS supports both deployment options while keeping the same core lifecycle workflow from registration to physical audits and ERP integration.\n\nCompare deployment options at https://www.onbrid.com/\n\n#AssetManagement #CloudComputing #EnterpriseSoftware",
+      "images": [
+        "images/01_title.png"
+      ]
+    }
+  ]
+}

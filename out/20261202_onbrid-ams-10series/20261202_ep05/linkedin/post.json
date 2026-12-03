@@ -1,0 +1,17 @@
+{
+  "platform": "linkedin",
+  "title": "",
+  "tags": [
+    "RFID",
+    "AssetManagement",
+    "ITInfrastructure"
+  ],
+  "parts": [
+    {
+      "text": "[다섯째 편] Before deploying RFID for asset management, inspect four physical and operational conditions on site.\n\nSkipping a site check is a common reason RFID rollouts stall. Verify these factors first:\n- Asset material and environment: Servers and metal fixtures require On-Metal tags and careful placement, while liquids and dense shelving affect read ranges.\n- Reader setup and audit routes: Match handheld RFID readers to how staff carry them, walk the facility, and connect over local networks.\n- Hybrid identification: Combine RFID with Barcode/QR labels where tags are hard to attach or item-level checks are preferred.\n\nReview the full adoption conditions at https://www.onbrid.com/\n\n#RFID #AssetManagement #ITInfrastructure",
+      "images": [
+        "images/01_title.png"
+      ]
+    }
+  ]
+}

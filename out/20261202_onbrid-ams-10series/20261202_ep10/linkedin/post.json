@@ -1,0 +1,17 @@
+{
+  "platform": "linkedin",
+  "title": "",
+  "tags": [
+    "AssetManagement",
+    "ITBudgeting",
+    "OnAMS"
+  ],
+  "parts": [
+    {
+      "text": "[열째 편] Step 06: Monitoring audit progress and budgeting the four components of asset management adoption.\n\nIn the final stage, teams review audit completion and asset status across departments and locations using the PROGRESS dashboard alongside ASSET LIST, SURVEY, and MOBILE views.\n\nWhen planning your adoption budget, account for four core components:\n- Tags and readers (RFID and/or Barcode/QR)\n- Legacy ledger data cleansing\n- System and ERP integration\n- On-site tagging and physical audit execution\n\nTailoring these four elements to your asset count, site locations, and audit scope avoids over-investing.\n\nThank you for following the ten-part series. Explore OnAMS and request a consultation at https://www.onbrid.com/\n\n#AssetManagement #ITBudgeting #OnAMS",
+      "images": [
+        "images/01_title.png"
+      ]
+    }
+  ]
+}

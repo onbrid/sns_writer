@@ -1,0 +1,486 @@
+{
+  "made": "2026-12-02T13:04:50.730Z",
+  "geo": "KR",
+  "lang": "ko",
+  "seeds": [
+    "AI",
+    "트렌드"
+  ],
+  "signals": [],
+  "notes": [
+    "Google Trends interest over time: Google answered 429 (it often blocks scripts). Open it yourself: https://trends.google.com/trends/explore?geo=KR&q=AI%2C%ED%8A%B8%EB%A0%8C%EB%93%9C",
+    "Naver DataLab: off (set NAVER_CLIENT_ID and NAVER_CLIENT_SECRET from your own developers.naver.com app to turn it on)."
+  ],
+  "trendingNow": [
+    {
+      "title": "안젤리나 졸리",
+      "traffic": "200+",
+      "date": "2026-12-02T11:30:00.000Z",
+      "news": [
+        {
+          "title": "헐렁한 청바지 말고, 안젤리나 졸리처럼 우아하게 입고 싶어요",
+          "url": "https://www.vogue.co.kr/2026/12/02/%ED%97%90%EB%A0%81%ED%95%9C-%EC%B2%AD%EB%B0%94%EC%A7%80-%EB%A7%90%EA%B3%A0-%EC%95%88%EC%A0%A4%EB%A6%AC%EB%82%98-%EC%A1%B8%EB%A6%AC%EC%B2%98%EB%9F%BC-%EC%9A%B0%EC%95%84%ED%95%98%EA%B2%8C-%EC%9E%85/",
+          "source": "Vogue korea"
+        },
+        {
+          "title": "Angelina Jolie gặp lại 2 chồng cũ",
+          "url": "https://www.vietnam.vn/ko/angelina-jolie-gap-lai-2-chong-cu",
+          "source": "Vietnam.vn"
+        }
+      ]
+    },
+    {
+      "title": "acl two",
+      "traffic": "200+",
+      "date": "2026-12-02T11:00:00.000Z",
+      "news": [
+        {
+          "title": "Persib Bandung target sixth straight ACL 2 win at Viettel FC in Group E finale",
+          "url": "https://m.dongqiudi.com/en/news/304092",
+          "source": "懂球帝"
+        },
+        {
+          "title": "AFC Champions League Two - Group E: The Cong - Viettel FC (VIE) 0-1 Persib Bandung (IDN)",
+          "url": "https://www.the-afc.com/en/club/afc_champions_league_two.html/news/group-e-the-cong-viettel-fc-vie-0-1-persib-bandung-idn",
+          "source": "The AFC"
+        }
+      ]
+    },
+    {
+      "title": "티켓링크",
+      "traffic": "1000+",
+      "date": "2026-12-02T10:40:00.000Z",
+      "news": [
+        {
+          "title": "[예매처의 진화]① 438억 수혈받은 NHN링크…공연 제작사까지 품었다",
+          "url": "https://www.bloter.net/news/articleView.html?idxno=680207",
+          "source": "블로터"
+        },
+        {
+          "title": "이준호 팬콘서트 ‘Twilight’, 내년 1월 3일간 개최…티켓링크 단독 판매",
+          "url": "https://www.youthassembly.kr/news/1058374",
+          "source": "유스연합"
+        }
+      ]
+    },
+    {
+      "title": "정을영",
+      "traffic": "5000+",
+      "date": "2026-12-02T10:30:00.000Z",
+      "news": [
+        {
+          "title": "박정수, 정을영에 '230억 압구정 건물' 선물…유재석 감탄",
+          "url": "https://www.mt.co.kr/entertainment/2026/12/02/2026120215330336517",
+          "source": "머니투데이"
+        },
+        {
+          "title": "\"째려보고 시비 걸며 시작\"…박정수, '정경호 父' 정을영과 25년 '혐관 로맨스'",
+          "url": "https://www.newsis.com/view/NISX20261202_0003892426",
+          "source": "뉴시스"
+        }
+      ]
+    },
+    {
+      "title": "배그",
+      "traffic": "500+",
+      "date": "2026-12-02T10:10:00.000Z",
+      "news": [
+        {
+          "title": "2026년 12월 상점 안내 - 뉴스 - PUBG: 배틀그라운드",
+          "url": "https://pubg.com/ko/news/11420",
+          "source": "PUBG: BATTLEGROUNDS"
+        },
+        {
+          "title": "아이브, 오늘 PUBG 협업 신곡 'Renegade' 발매 및MV 공개",
+          "url": "https://www.newstown.co.kr/news/articleView.html?idxno=724252",
+          "source": "뉴스타운"
+        }
+      ]
+    },
+    {
+      "title": "구속영장",
+      "traffic": "500+",
+      "date": "2026-12-02T09:50:00.000Z",
+      "news": [
+        {
+          "title": "선관위 특검, ‘150억 입찰 비리’ 납품업자 3명에 구속영장 청구",
+          "url": "https://www.chosun.com/national/court_law/2026/12/02/6CQKW66O4JDEBADWOQGHRTYEPI/",
+          "source": "조선일보"
+        },
+        {
+          "title": "특검, ‘선거용품 입찰 특혜 의혹’ 전 정당과장 등 3명 구속영장 청구",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8728390",
+          "source": "KBS 뉴스"
+        }
+      ]
+    },
+    {
+      "title": "viettel fc vs persib bandung",
+      "traffic": "500+",
+      "date": "2026-12-02T09:40:00.000Z",
+      "news": []
+    },
+    {
+      "title": "대구 대 화성",
+      "traffic": "5000+",
+      "date": "2026-12-02T09:30:00.000Z",
+      "news": [
+        {
+          "title": "3위 이랜드 vs 4위 대구, K리그1 승격권 두고 PO 격돌",
+          "url": "https://www.yna.co.kr/view/AKR20261202187800007",
+          "source": "연합뉴스"
+        },
+        {
+          "title": "비겨도 되는 김도균 감독은 선제 득점을, 무조건 이겨야 하는 조성환 감독은 선제 실점을 강조했다[현장 인터뷰]",
+          "url": "https://www.chosun.com/sports/football/2026/12/02/HAZGGM3DHEYWKMRXMJSTSYRSMY/",
+          "source": "조선일보"
+        }
+      ]
+    },
+    {
+      "title": "티오더",
+      "traffic": "200+",
+      "date": "2026-12-02T09:30:00.000Z",
+      "news": [
+        {
+          "title": "[단독] 테이블 주문 1위 티오더 해킹…점주 비번·손님 번호 샜다",
+          "url": "https://www.mk.co.kr/news/business/12224361",
+          "source": "매일경제"
+        },
+        {
+          "title": "테이블오더 1위 티오더 해킹... 점주 계정·고객 번호 유출",
+          "url": "https://www.boannews.com/news/articleView.html?idxno=147722",
+          "source": "보안뉴스"
+        }
+      ]
+    },
+    {
+      "title": "전북 대 감바 오사카",
+      "traffic": "10000+",
+      "date": "2026-12-02T09:20:00.000Z",
+      "news": [
+        {
+          "title": "[AFC축구 전적] 전북 1-0 감바 오사카",
+          "url": "https://www.yna.co.kr/view/AKR20261202186900007",
+          "source": "연합뉴스"
+        },
+        {
+          "title": "‘결승골 작렬’ 모따 “김하준과 약속한 플레이가 완벽하게 나왔다” [현장 인터뷰]",
+          "url": "https://www.chosun.com/sports/football/2026/12/02/MRTDGNJXGVRDSN3CMVQTCMDBMY/",
+          "source": "조선일보"
+        }
+      ]
+    }
+  ],
+  "suggest": {
+    "AI": {
+      "google": [
+        "aion2",
+        "ai 에이전트",
+        "ai 안경",
+        "airbnb",
+        "ai이숲",
+        "ai studio",
+        "ai모드",
+        "ai 검사기",
+        "ai스튜디오"
+      ],
+      "youtube": [
+        "ai 드라마",
+        "ai 노래",
+        "ai 영화",
+        "ai안경",
+        "ai 드라마 풀버전 완결",
+        "ai bl drama",
+        "ai노래 1위",
+        "ai 로판",
+        "aizo"
+      ],
+      "naver": [
+        "AI 안경",
+        "ai 뜻",
+        "ai 판독기",
+        "ai 이미지 생성",
+        "ai 대화",
+        "ai 검사기",
+        "ai 종류",
+        "ai 렌즈",
+        "클로드 ai"
+      ]
+    },
+    "트렌드": {
+      "google": [
+        "트렌드 코리아 2027",
+        "트렌드세터",
+        "트렌드 코리아",
+        "트렌드 뜻",
+        "트렌드포스",
+        "트렌드 트랜드",
+        "트렌드 코리아 2026",
+        "트렌드어워드",
+        "트랜드메카"
+      ],
+      "youtube": [
+        "트렌드코리아 2027",
+        "트렌드코리아 2026",
+        "트렌드지",
+        "트렌드쇼퍼",
+        "트렌드세터",
+        "트렌드편집샵",
+        "트렌드편집샵2",
+        "트렌드픽",
+        "트렌드코리아"
+      ],
+      "naver": [
+        "트렌드 코리아 2027",
+        "트렌드 뜻",
+        "트렌드 다큐 도시락",
+        "트렌드어스케이스",
+        "트렌드픽",
+        "트렌드 테스트",
+        "스타트렌드",
+        "어반트렌드",
+        "트렌드메카"
+      ]
+    }
+  },
+  "wiki": {
+    "AI|ko": {
+      "title": "AI",
+      "url": "https://ko.wikipedia.org/wiki/AI",
+      "lang": "ko",
+      "views": [
+        {
+          "month": "2025-06",
+          "views": 44
+        },
+        {
+          "month": "2025-07",
+          "views": 40
+        },
+        {
+          "month": "2025-08",
+          "views": 47
+        },
+        {
+          "month": "2025-09",
+          "views": 60
+        },
+        {
+          "month": "2025-10",
+          "views": 51
+        },
+        {
+          "month": "2025-11",
+          "views": 83
+        },
+        {
+          "month": "2025-12",
+          "views": 55
+        },
+        {
+          "month": "2026-01",
+          "views": 36
+        },
+        {
+          "month": "2026-02",
+          "views": 34
+        },
+        {
+          "month": "2026-03",
+          "views": 61
+        },
+        {
+          "month": "2026-04",
+          "views": 65
+        },
+        {
+          "month": "2026-05",
+          "views": 154
+        },
+        {
+          "month": "2026-06",
+          "views": 131
+        },
+        {
+          "month": "2026-07",
+          "views": 46
+        },
+        {
+          "month": "2026-08",
+          "views": 21
+        },
+        {
+          "month": "2026-09",
+          "views": 52
+        },
+        {
+          "month": "2026-10",
+          "views": 90
+        },
+        {
+          "month": "2026-11",
+          "views": 67
+        }
+      ]
+    },
+    "AI|en": {
+      "title": "AI",
+      "url": "https://en.wikipedia.org/wiki/AI",
+      "lang": "en",
+      "views": [
+        {
+          "month": "2025-06",
+          "views": 4329
+        },
+        {
+          "month": "2025-07",
+          "views": 3458
+        },
+        {
+          "month": "2025-08",
+          "views": 4270
+        },
+        {
+          "month": "2025-09",
+          "views": 4521
+        },
+        {
+          "month": "2025-10",
+          "views": 3851
+        },
+        {
+          "month": "2025-11",
+          "views": 3802
+        },
+        {
+          "month": "2025-12",
+          "views": 4781
+        },
+        {
+          "month": "2026-01",
+          "views": 5964
+        },
+        {
+          "month": "2026-02",
+          "views": 4023
+        },
+        {
+          "month": "2026-03",
+          "views": 5005
+        },
+        {
+          "month": "2026-04",
+          "views": 4618
+        },
+        {
+          "month": "2026-05",
+          "views": 5668
+        },
+        {
+          "month": "2026-06",
+          "views": 6851
+        },
+        {
+          "month": "2026-07",
+          "views": 4345
+        },
+        {
+          "month": "2026-08",
+          "views": 4489
+        },
+        {
+          "month": "2026-09",
+          "views": 5171
+        },
+        {
+          "month": "2026-10",
+          "views": 6743
+        },
+        {
+          "month": "2026-11",
+          "views": 5275
+        }
+      ]
+    },
+    "트렌드|ko": {
+      "title": "트렌드",
+      "url": "https://ko.wikipedia.org/wiki/%ED%8A%B8%EB%A0%8C%EB%93%9C",
+      "lang": "ko",
+      "views": [
+        {
+          "month": "2025-06",
+          "views": 6
+        },
+        {
+          "month": "2025-07",
+          "views": 14
+        },
+        {
+          "month": "2025-08",
+          "views": 11
+        },
+        {
+          "month": "2025-09",
+          "views": 3
+        },
+        {
+          "month": "2025-10",
+          "views": 34
+        },
+        {
+          "month": "2025-11",
+          "views": 13
+        },
+        {
+          "month": "2025-12",
+          "views": 4
+        },
+        {
+          "month": "2026-01",
+          "views": 9
+        },
+        {
+          "month": "2026-02",
+          "views": 5
+        },
+        {
+          "month": "2026-03",
+          "views": 4
+        },
+        {
+          "month": "2026-04",
+          "views": 2
+        },
+        {
+          "month": "2026-05",
+          "views": 21
+        },
+        {
+          "month": "2026-06",
+          "views": 10
+        },
+        {
+          "month": "2026-07",
+          "views": 8
+        },
+        {
+          "month": "2026-08",
+          "views": 8
+        },
+        {
+          "month": "2026-09",
+          "views": 12
+        },
+        {
+          "month": "2026-10",
+          "views": 2
+        },
+        {
+          "month": "2026-11",
+          "views": 4
+        }
+      ]
+    }
+  }
+}

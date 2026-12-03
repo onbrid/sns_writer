@@ -1,0 +1,34 @@
+{
+  "ok": true,
+  "fails": 0,
+  "warns": 3,
+  "findings": [
+    {
+      "platform": "naver",
+      "rule": "seo",
+      "level": "warn",
+      "part": null,
+      "message": "Naver blog: the title is 44 characters; up to about 40 shows in search.",
+      "fix": "Cut the title, search words first."
+    },
+    {
+      "platform": "naver",
+      "rule": "seo",
+      "level": "warn",
+      "part": null,
+      "message": "Naver blog: the first paragraph does not have \"RFID 바코드 QR 자산관리\".",
+      "fix": "Say the search words once in the first paragraph."
+    },
+    {
+      "platform": "naver",
+      "rule": "seo",
+      "level": "warn",
+      "part": null,
+      "message": "Naver blog: no heading has \"RFID 바코드 QR 자산관리\".",
+      "fix": "Use the words in one heading."
+    }
+  ],
+  "images": [],
+  "checkedAt": "2026-12-02T14:16:46.127Z",
+  "hash": "2ae7e1ca79eec07317e2a0d07ae3c5aa1c22001801aff3301f4b397186ece29c"
+}

@@ -1,0 +1,9 @@
+{
+  "url": "",
+  "channels": {
+    "threads": "[일곱째 편] 자산관리 시스템 도입 03단계는 '자산 정보 등록'과 현장 라벨·태그 부착입니다.\n\n이 단계를 거쳐야 비로소 현장의 물품과 전산 대장이 1대1로 연결됩니다.",
+    "x": "[일곱째 편] 자산관리 시스템 도입 03단계: 자산 정보 등록과 현장 라벨 부착.",
+    "linkedin": "[일곱째 편] Step 03: Registering asset data and applying tags or labels in the field.\n\nThis is the step where physical equipment is linked one-to-one with your digital ledger:\n- Connect RFID tags or barcode/QR identifiers to each asset record\n- Map installation location, assigned department, and required history fields\n- Manage all registered items inside the centralized ASSET LIST view\n\nOnce tags and labels are attached in readable positions, your team is ready for fast mobile and handheld field audits.\n\nSee the registration workflow at https://www.onbrid.com/\n\n#AssetManagement #Tagging #OnAMS"
+  },
+  "note": "For connect-ai-marketer crossposter: first post of each thread only, text only. The full threads with pictures are in writer-package.json."
+}

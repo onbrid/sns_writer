@@ -1,0 +1,42 @@
+{
+  "ok": true,
+  "fails": 0,
+  "warns": 4,
+  "findings": [
+    {
+      "platform": "naver",
+      "rule": "seo",
+      "level": "warn",
+      "part": null,
+      "message": "Naver blog: the title is 42 characters; up to about 40 shows in search.",
+      "fix": "Cut the title, search words first."
+    },
+    {
+      "platform": "naver",
+      "rule": "seo",
+      "level": "warn",
+      "part": null,
+      "message": "Naver blog: the title does not have the search words \"자산대장 정비 ERP 연계\".",
+      "fix": "Put them near the front of the title."
+    },
+    {
+      "platform": "naver",
+      "rule": "seo",
+      "level": "warn",
+      "part": null,
+      "message": "Naver blog: the first paragraph does not have \"자산대장 정비 ERP 연계\".",
+      "fix": "Say the search words once in the first paragraph."
+    },
+    {
+      "platform": "naver",
+      "rule": "seo",
+      "level": "warn",
+      "part": null,
+      "message": "Naver blog: no heading has \"자산대장 정비 ERP 연계\".",
+      "fix": "Use the words in one heading."
+    }
+  ],
+  "images": [],
+  "checkedAt": "2026-12-02T14:18:01.801Z",
+  "hash": "b2047543ad4e6e80c41c71d20e22cd58945f667ee6f671150133b66ac9cb8ee3"
+}

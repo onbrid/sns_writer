@@ -1,0 +1,128 @@
+{
+  "made": "2026-12-02T14:18:58.776Z",
+  "status": "needs human OK",
+  "source": "온브리드 자산관리 시스템 도입",
+  "paths": "relative to the run folder (the folder that holds handoff/)",
+  "platforms": [
+    {
+      "platform": "threads",
+      "ready": true,
+      "title": "",
+      "tags": [
+        "자산관리"
+      ],
+      "videos": [],
+      "parts": [
+        {
+          "text": "[일곱째 편] 자산관리 시스템 도입 03단계는 '자산 정보 등록'과 현장 라벨·태그 부착입니다.\n\n이 단계를 거쳐야 비로소 현장의 물품과 전산 대장이 1대1로 연결됩니다.",
+          "images": [
+            "threads/images/01_title.png"
+          ]
+        },
+        {
+          "text": "자산 식별 정보(RFID 태그 또는 바코드·QR 라벨)를 설치 위치, 담당 부서, 이력 항목과 연결해 등록합니다.\n등록된 정보는 자산 관리 대장(ASSET LIST) 화면에서 한눈에 조회하고 관리할 수 있습니다.",
+          "images": []
+        },
+        {
+          "text": "금속 비품은 On-Metal 태그 위치에 유의하고, 개별 확인이 필요한 자산은 QR 라벨을 잘 보이는 곳에 붙여 두면 이후 실사 속도가 확 달라집니다.\n\n기능 화면은 https://www.onbrid.com/ 에서 확인할 수 있습니다.\n다음 회차에서는 '모바일·PDA 기반 현장 재물조사'를 다룹니다.\n\n#자산관리",
+          "images": [
+            "threads/images/02_steps.png"
+          ]
+        }
+      ]
+    },
+    {
+      "platform": "naver",
+      "ready": true,
+      "title": "[일곱째 편] 자산 정보 등록과 라벨 부착, 실물과 전산 대장을 잇는 핵심 작업",
+      "tags": [
+        "자산관리",
+        "자산정보등록",
+        "자산라벨",
+        "QR라벨",
+        "RFID태그",
+        "온브리드",
+        "ASSETLIST"
+      ],
+      "videos": [],
+      "parts": [
+        {
+          "text": "기존 대장 정비 기준이 잡혔다면 이제 실물 자산과 전산 데이터를 묶어 줄 차례입니다. 온브리드(https://www.onbrid.com/) 도입 흐름의 03단계인 '자산 정보 등록'은 자산 식별 정보와 위치, 담당 부서, 이력 항목을 연결하는 과정입니다 [3].\n\n1. 식별 정보와 위치·부서·이력 연결하기\n\n자산 등록 시에는 RFID 태그나 바코드·QR 라벨 등 자산 식별 정보를 대장에 연결합니다 [3]. 이때 단순히 품명만 넣는 것이 아니라 자산의 실제 설치 위치와 사용 부서, 향후 추적이 필요한 이력 항목까지 함께 매핑해야 현장에서 실물 확인이 쉬워집니다 [3].\n\n2. 자산 관리 대장(ASSET LIST)으로 관리하기\n\n등록이 끝나면 자산별 식별 정보, 위치, 이력을 통합 관리하는 자산 관리 대장(ASSET LIST) 화면에서 전체 자산을 조회할 수 있습니다 [3]. QR 라벨을 활용하는 경우 자산 등록 시 생성되는 전용 QR 라벨을 출력해 부착하면 모바일 환경에서도 어디서나 자산을 확인할 수 있습니다 [4].\n\n3. 현장 부착 시 실무 팁\n\n실제 부착 단계에서는 리더기나 스마트폰 카메라가 태그를 가리지 않고 읽을 수 있는 위치를 정하는 것이 핵심입니다. 특히 서버나 철제 비품은 앞서 점검한 On-Metal 태그 부착 위치를 지키는 것이 좋습니다 [3]. 온브리드 자산 관리 대장 화면과 등록 흐름은 https://www.onbrid.com/ 에서 확인하실 수 있으며, 다음 회차에서는 현장 재물조사 실행 방법을 다룹니다.\n\n출처\n\n- RFID 자산관리시스템·RFID 물품관리시스템 | (주)온브리드, onbrid.com, https://www.onbrid.com/\n- 자산관리시스템 | Docu, docugroup.kr, https://www.docugroup.kr/asset.html",
+          "images": [
+            "naver/images/01_title.png",
+            "naver/images/02_steps.png",
+            "naver/images/03_quote_0000.png"
+          ]
+        }
+      ]
+    },
+    {
+      "platform": "x",
+      "ready": true,
+      "title": "",
+      "tags": [
+        "자산관리",
+        "OnAMS"
+      ],
+      "videos": [],
+      "parts": [
+        {
+          "text": "[일곱째 편] 자산관리 시스템 도입 03단계: 자산 정보 등록과 현장 라벨 부착.",
+          "images": [
+            "x/images/01_title.png"
+          ]
+        },
+        {
+          "text": "RFID·QR 식별 정보를 설치 위치, 담당 부서, 이력 항목과 연결해 자산 관리 대장(ASSET LIST)에 반영합니다.",
+          "images": []
+        },
+        {
+          "text": "현장 부착 위치까지 맞추면 실사 준비가 끝납니다.\n자세히: https://www.onbrid.com/\n\n#자산관리 #OnAMS",
+          "images": []
+        }
+      ]
+    },
+    {
+      "platform": "linkedin",
+      "ready": true,
+      "title": "",
+      "tags": [
+        "AssetManagement",
+        "Tagging",
+        "OnAMS"
+      ],
+      "videos": [],
+      "parts": [
+        {
+          "text": "[일곱째 편] Step 03: Registering asset data and applying tags or labels in the field.\n\nThis is the step where physical equipment is linked one-to-one with your digital ledger:\n- Connect RFID tags or barcode/QR identifiers to each asset record\n- Map installation location, assigned department, and required history fields\n- Manage all registered items inside the centralized ASSET LIST view\n\nOnce tags and labels are attached in readable positions, your team is ready for fast mobile and handheld field audits.\n\nSee the registration workflow at https://www.onbrid.com/\n\n#AssetManagement #Tagging #OnAMS",
+          "images": [
+            "linkedin/images/01_title.png"
+          ]
+        }
+      ]
+    },
+    {
+      "platform": "instagram",
+      "ready": true,
+      "title": "",
+      "tags": [
+        "자산관리",
+        "자산라벨",
+        "온브리드",
+        "OnAMS",
+        "재물조사"
+      ],
+      "videos": [],
+      "parts": [
+        {
+          "text": "[일곱째 편] 자산 정보 등록과 현장 라벨 부착, 실물과 대장을 잇는 순간\n\nRFID 태그나 QR 라벨의 식별 정보를 설치 위치, 담당 부서, 이력 항목과 연결해 등록하면 자산 관리 대장(ASSET LIST)이 완성됩니다.\n금속 자산은 On-Metal 태그 부착 위치까지 챙겨 주세요.\n\n다음 회차에서는 '모바일·PDA 기반 현장 재물조사'를 알아봅니다.\n참고: https://www.onbrid.com/\n\n#자산관리 #자산라벨 #온브리드 #OnAMS #재물조사",
+          "images": [
+            "instagram/images/01_title.png",
+            "instagram/images/02_steps.png",
+            "instagram/images/03_title.png"
+          ]
+        }
+      ]
+    }
+  ]
+}

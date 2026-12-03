@@ -1,0 +1,9 @@
+{
+  "url": "",
+  "channels": {
+    "threads": "[첫째 편] 엑셀 자산대장, 실사 때만 되면 숫자가 안 맞는 이유가 있습니다.\n\n취득, 이동, 대여, 수선, 폐기 이력이 대장과 따로 놀기 때문입니다.",
+    "x": "[첫째 편] 자산관리 시스템 도입, 엑셀로 버티면 실사 때마다 숫자가 어긋납니다.",
+    "linkedin": "[첫째 편] Why spreadsheets break down during physical asset audits, and how to move toward a full-lifecycle asset management system.\n\nWhen asset counts grow or equipment moves frequently across departments, manual ledgers quickly fall out of sync with physical inventory. Teams spend excessive hours reconciling discrepancies during periodic counts.\n\nOnbrid's OnAMS connects the entire asset lifecycle: registration, classification, acquisition, transfers, disposal history, field inventory audits, and ERP integration. By pairing smart terminals with a central ledger, teams verify physical assets in real time and keep transparent records.\n\nOver this ten-part series, we will walk step by step through planning, deployment models, RFID vs. QR/barcode selection, data cleansing, field audits, and ongoing operations.\n\nExplore the solution overview at https://www.onbrid.com/\n\n#AssetManagement #OnAMS #EnterpriseIT"
+  },
+  "note": "For connect-ai-marketer crossposter: first post of each thread only, text only. The full threads with pictures are in writer-package.json."
+}

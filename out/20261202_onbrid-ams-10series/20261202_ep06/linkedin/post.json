@@ -1,0 +1,17 @@
+{
+  "platform": "linkedin",
+  "title": "",
+  "tags": [
+    "ERPIntegration",
+    "AssetManagement",
+    "DataGovernance"
+  ],
+  "parts": [
+    {
+      "text": "[여섯째 편] Cleansing your legacy asset ledger and planning ERP integration before data migration.\n\nMoving messy spreadsheets into a new system only digitizes existing errors. Before importing records, establish four technical rules:\n- Map existing asset numbers to new RFID, barcode, or QR identifiers\n- Define the system of record and data refresh schedule\n- Confirm available ERP integration interfaces and error-handling procedures\n- Reconcile physical items against the ledger if historical discrepancies are high\n\nOnbrid supports both ERP-linked OnAMS deployments and on-site ledger cleansing services.\n\nSee integration details at https://www.onbrid.com/\n\n#ERPIntegration #AssetManagement #DataGovernance",
+      "images": [
+        "images/01_title.png"
+      ]
+    }
+  ]
+}

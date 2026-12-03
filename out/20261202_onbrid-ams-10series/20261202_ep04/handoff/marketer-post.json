@@ -1,0 +1,9 @@
+{
+  "url": "",
+  "channels": {
+    "threads": "[넷째 편] 자산관리 시스템 도입 02단계는 '식별 체계 구성'입니다. RFID와 바코드·QR 중 무엇을 써야 할까요?\n\n정답은 하나가 아닙니다. 자산의 특성과 현장 업무 절차에 따라 구분하고 병행하는 것입니다.",
+    "x": "[넷째 편] 자산관리 시스템 도입 02단계: RFID vs 바코드·QR 선택 기준.",
+    "linkedin": "[넷째 편] Step 02: Choosing between RFID and Barcode/QR for asset identification.\n\nMany teams treat RFID and QR codes as an either-or choice. In practice, they serve different operational needs:\n- RFID uses tags and handheld readers to connect field checks with ledger records, ideal for organizations with large asset volumes or frequent movement.\n- Barcode and QR labels support item-by-item verification and mobile web scanning without requiring extra app installs.\n\nOnbrid helps organizations combine RFID and Barcode/QR across the same management workflow based on asset material and verification procedures.\n\nLearn more at https://www.onbrid.com/\n\n#RFID #AssetTracking #SupplyChain"
+  },
+  "note": "For connect-ai-marketer crossposter: first post of each thread only, text only. The full threads with pictures are in writer-package.json."
+}

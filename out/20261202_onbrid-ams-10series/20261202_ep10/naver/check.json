@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "fails": 0,
+  "warns": 2,
+  "findings": [
+    {
+      "platform": "naver",
+      "rule": "seo",
+      "level": "warn",
+      "part": null,
+      "message": "Naver blog: the title is 44 characters; up to about 40 shows in search.",
+      "fix": "Cut the title, search words first."
+    },
+    {
+      "platform": "naver",
+      "rule": "seo",
+      "level": "warn",
+      "part": null,
+      "message": "Naver blog: the first paragraph does not have \"자산관리 시스템 도입 비용\".",
+      "fix": "Say the search words once in the first paragraph."
+    }
+  ],
+  "images": [],
+  "checkedAt": "2026-12-02T14:20:21.850Z",
+  "hash": "ab1a2acda80322edbb697657701c7939f60d1b2a0730ec2b677fc80456523ef9"
+}

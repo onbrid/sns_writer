@@ -1,0 +1,17 @@
+{
+  "platform": "linkedin",
+  "title": "",
+  "tags": [
+    "AssetManagement",
+    "Operations",
+    "OnAMS"
+  ],
+  "parts": [
+    {
+      "text": "[둘째 편] Step 01 of adopting an asset management system is not buying hardware. It is defining what you manage and the scope of verification.\n\nBefore choosing tags or readers, clarify three fundamentals:\n- Asset classification across equipment, fixtures, and supplies\n- Required ledger fields such as location, department, and lifecycle history\n- Operational scope covering periodic audits as well as transfers, rentals, repairs, and disposals\n\nAligning your existing ledger with actual field verification needs prevents rework later when you configure identification methods.\n\nSee the full adoption framework at https://www.onbrid.com/\n\n#AssetManagement #Operations #OnAMS",
+      "images": [
+        "images/01_title.png"
+      ]
+    }
+  ]
+}

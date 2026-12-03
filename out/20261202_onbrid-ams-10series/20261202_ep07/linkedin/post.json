@@ -1,0 +1,17 @@
+{
+  "platform": "linkedin",
+  "title": "",
+  "tags": [
+    "AssetManagement",
+    "Tagging",
+    "OnAMS"
+  ],
+  "parts": [
+    {
+      "text": "[일곱째 편] Step 03: Registering asset data and applying tags or labels in the field.\n\nThis is the step where physical equipment is linked one-to-one with your digital ledger:\n- Connect RFID tags or barcode/QR identifiers to each asset record\n- Map installation location, assigned department, and required history fields\n- Manage all registered items inside the centralized ASSET LIST view\n\nOnce tags and labels are attached in readable positions, your team is ready for fast mobile and handheld field audits.\n\nSee the registration workflow at https://www.onbrid.com/\n\n#AssetManagement #Tagging #OnAMS",
+      "images": [
+        "images/01_title.png"
+      ]
+    }
+  ]
+}

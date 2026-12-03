@@ -1,0 +1,9 @@
+{
+  "url": "",
+  "channels": {
+    "threads": "[둘째 편] 자산관리 시스템 도입 01단계는 솔루션을 고르는 게 아니라 '관리 대상 확인'입니다.\n\n무엇을 어디까지 관리할지 정하지 않으면 태그를 붙여도 대장이 다시 어지러워집니다.",
+    "x": "[둘째 편] 자산관리 시스템 도입 첫 단계는 장비 구매가 아니라 '관리 대상 확인'입니다.",
+    "linkedin": "[둘째 편] Step 01 of adopting an asset management system is not buying hardware. It is defining what you manage and the scope of verification.\n\nBefore choosing tags or readers, clarify three fundamentals:\n- Asset classification across equipment, fixtures, and supplies\n- Required ledger fields such as location, department, and lifecycle history\n- Operational scope covering periodic audits as well as transfers, rentals, repairs, and disposals\n\nAligning your existing ledger with actual field verification needs prevents rework later when you configure identification methods.\n\nSee the full adoption framework at https://www.onbrid.com/\n\n#AssetManagement #Operations #OnAMS"
+  },
+  "note": "For connect-ai-marketer crossposter: first post of each thread only, text only. The full threads with pictures are in writer-package.json."
+}
