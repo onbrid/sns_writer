@@ -5,7 +5,7 @@
 ## 구성
 
 - `out/`: 리서치 결과와 채널별 콘텐츠 산출물
-- `out/20261202_onbrid-ams-10series/`: 온브리드 자산관리 10회 시리즈와 회차별 결과
+- `out/20261202_onbrid-ams-10series/`: 온브리드 자산관리 10회 시리즈(`index.html` 통합 목차 및 `20261202_ep01`~`20261202_ep10` 회차별 결과)
 - 각 회차의 `source/`: 원본 자료, `<채널>/post.md`: 작성 원고
 - 각 회차의 `index.html`, `sheet.jpg`: 통합 미리보기와 이미지 모음
 - 각 회차의 `check.md`, `<채널>/check.json`: 저장된 검수 결과
@@ -55,6 +55,8 @@ npx --yes "github:wonseokjung/connect-ai-writer#a5d767dc59830068056a418e3d01b03d
 
 출력된 새 작업 폴더의 `brief.md`와 `source/source.txt`를 읽고 편집 브리프와 채널별 `post.md`를 작성한 후 해당 폴더를 `build`합니다. `start`와 `build`만으로 본문이 자동 작성되지는 않습니다. 직접 작성하거나 설치된 작성 에이전트를 사용해야 합니다. 원본으로 텍스트·마크다운·자막·리서치 폴더 등을 사용할 수 있으며, 상세 옵션은 생성기의 `--help`를 참고하십시오.
 
-## 확인된 범위
+## 확인된 범위 및 게시 현황
 
-Windows에서 Node.js 22.23.4, Chrome, FFmpeg와 설치된 생성기 0.3.1을 사용해 1회차 복사본을 빌드했습니다. 다섯 채널의 결과가 생성됐고 네이버 소제목 검색어 관련 경고 1건이 남았습니다. 이 검증은 기존 원고의 재빌드이며, 새 환경에서의 설치나 새로운 글의 자동 작성까지 검증한 것은 아닙니다. `build`는 게시하지 않습니다.
+- Windows에서 Node.js 22.23.4, Chrome, FFmpeg와 설치된 생성기 0.3.1을 사용해 `out/20261202_onbrid-ams-10series/` 10회차 전체의 원고·카드 이미지·미리보기를 빌드했습니다(1회차 네이버 블로그 소제목 검색어 등 일부 `LOOK` 경고가 남아 있을 수 있으며, `build` 자체는 게시하지 않습니다).
+- Ego Lite(`ego-browser`) 연동을 통해 **1회차(`20261202_ep01`)** 및 **2회차(`20261202_ep02`)**를 Threads, 네이버 블로그(`onbridsync`), Instagram(`jinkyuryu`), LinkedIn에 게시했습니다(X는 두 회차 모두 게시 버튼 클릭 후 `publish-not-confirmed` 상태). **3~10회차**는 아직 게시되지 않은 초안·패키지 상태입니다.
+- 참고: X 다중 `fileInput`/`tweetButton` 클릭, Threads 스크린샷 타임아웃 방어, LinkedIn 게시 지원은 로컬 생성기 런타임(`~/.connect-ai/connect-ai-writer/0.3.1/lib/post.mjs`)에 보완 반영되어 있으며 저장소 내부 파일에는 포함되지 않습니다.
